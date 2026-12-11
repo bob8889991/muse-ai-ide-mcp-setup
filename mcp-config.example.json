@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "muse-local-gateway": {
+      "command": "node",
+      "args": [
+        "/path/to/muse-local-gateway/dist/index.js"
+      ],
+      "env": {
+        "MUSE_GATEWAY_URL": "http://127.0.0.1:18610",
+        "MUSE_GATEWAY_KEY": "replace-with-your-local-key"
+      }
+    }
+  }
+}
